@@ -24,6 +24,14 @@ export default {
       value: true,
     };
   },
+  watch: {
+    defaultValue: function (value) {
+      if (!(this.name in localStorage)) {
+        this.value = value;
+        this.$emit("updated", value);
+      }
+    },
+  },
   created: function () {
     this.secondaryIcon = this.iconAlt || this.icon;
 

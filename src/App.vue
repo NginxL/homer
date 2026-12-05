@@ -186,7 +186,9 @@ export default {
           let pageConfig = await this.getConfig(
             `assets/${this.currentPage}.yml`,
           );
-          config = Object.assign(config, pageConfig);
+          config = Object.assign(config, pageConfig, {
+            defaults: { ...config.defaults, ...pageConfig.defaults },
+          });
         }
       } catch (error) {
         console.log(error);
