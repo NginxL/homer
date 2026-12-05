@@ -175,6 +175,7 @@ export default {
       }
     },
     buildDashboard: async function () {
+      this.showMenu = false;
       const defaults = parse(defaultConfig);
       let config;
       try {
