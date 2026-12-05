@@ -63,22 +63,10 @@ export default {
     },
     toggleTheme: function () {
       this.mode = (this.mode + 1) % 3;
-      switch (this.mode) {
-        // Default behavior
-        case 0:
-          localStorage.removeItem("overrideDark");
-          break;
-        // Force light theme
-        case 1:
-          localStorage.overrideDark = false;
-          break;
-        // Force dark theme
-        case 2:
-          localStorage.overrideDark = true;
-          break;
-        default:
-          // Should be unreachable
-          break;
+      if (this.mode === 0 || this.mode === this.defaultMode()) {
+        localStorage.removeItem("overrideDark");
+      } else {
+        localStorage.overrideDark = this.mode === 2;
       }
 
       this.isDark = this.getIsDark();

@@ -45,6 +45,8 @@ proxy:
 
 
 # Set the default layout and color scheme
+# A theme or layout picked with the navbar toggles that differs from these defaults is saved in the browser
+# and takes precedence. Switching back to the default, or the theme to auto, clears that choice.
 defaults:
   layout: columns # Either 'columns', or 'list'
   colorTheme: auto # One of 'auto', 'light', or 'dark'

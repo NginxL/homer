@@ -46,7 +46,11 @@ export default {
   methods: {
     toggleSetting: function () {
       this.value = !this.value;
-      localStorage[this.name] = this.value;
+      if (this.value === this.defaultValue) {
+        localStorage.removeItem(this.name);
+      } else {
+        localStorage[this.name] = this.value;
+      }
       this.$emit("updated", this.value);
     },
   },
