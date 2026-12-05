@@ -1,8 +1,5 @@
 <template>
-  <a
-    class="navbar-item is-inline-block-mobile"
-    @click.prevent="toggleSetting()"
-  >
+  <a class="navbar-item" @click.prevent="toggleSetting()">
     <span><i :class="['fas', 'fa-fw', value ? icon : secondaryIcon]"></i></span>
     <slot></slot>
   </a>

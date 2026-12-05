@@ -102,6 +102,16 @@ Every card moved onto a shared layout, so a few selectors no longer match:
 
 `.card:hover` still matches, so hover rules keyed on the card itself keep working.
 
+## My custom stylesheet stopped styling the navbar on small screens
+
+Below 1024px, the theme, layout and search tools stay on the bar, and the menu holds only the links:
+
+- `.navbar-burger` is gone. The menu button is a `.navbar-item` inside `.navbar-brand`, showing `fa-ellipsis-vertical`, or `fa-angle-up` while the menu is open.
+- `.navbar-menu` no longer draws a box (it uses `display: contents`), so background, shadow and padding rules on it have no effect. The links sit in `.navbar-start`, shown only while the menu is open.
+- The tools no longer carry the `is-inline-block-mobile` helper.
+
+If your stylesheet only hid the navbar, set `navbar: false` instead.
+
 ## I cannot select card text, and some tooltips stopped appearing
 
 The whole card is one link, drawn as a transparent overlay on top of the content. That overlay takes the pointer, so text inside a card can no longer be selected, and a native `title` tooltip on an element in the card body no longer opens. Tooltips on the badges and the tag are unaffected, as those sit above the overlay.

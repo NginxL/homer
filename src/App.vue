@@ -48,10 +48,9 @@
 
         <SearchInput
           v-if="showNavbar"
-          class="navbar-item is-inline-block-mobile"
+          class="navbar-item"
           :hotkey="searchHotkey()"
           @input="filterServices($event)"
-          @search-focus="showMenu = true"
           @search-open="navigateToFirstService"
           @search-cancel="filterServices()"
         />

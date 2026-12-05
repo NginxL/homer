@@ -1,9 +1,5 @@
 <template>
-  <a
-    aria-label="Toggle dark mode"
-    class="navbar-item is-inline-block-mobile"
-    @click="toggleTheme()"
-  >
+  <a aria-label="Toggle dark mode" class="navbar-item" @click="toggleTheme()">
     <i
       :class="`${faClasses[mode]}`"
       class="fa-fw"
