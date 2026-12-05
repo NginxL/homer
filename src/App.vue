@@ -46,6 +46,7 @@
         />
 
         <SearchInput
+          v-if="config.links"
           class="navbar-item is-inline-block-mobile"
           :hotkey="searchHotkey()"
           @input="filterServices($event)"
