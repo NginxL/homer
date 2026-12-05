@@ -28,6 +28,7 @@
       </section>
 
       <Navbar
+        v-show="showNavbar"
         :open="showMenu"
         :links="config.links"
         @navbar-toggle="showMenu = !showMenu"
@@ -46,7 +47,7 @@
         />
 
         <SearchInput
-          v-if="config.links"
+          v-if="showNavbar"
           class="navbar-item is-inline-block-mobile"
           :hotkey="searchHotkey()"
           @input="filterServices($event)"
@@ -154,6 +155,9 @@ export default {
   computed: {
     configurationNeeded: function () {
       return (this.loaded && !this.services) || this.configNotFound;
+    },
+    showNavbar: function () {
+      return this.config.navbar ?? Boolean(this.config.links);
     },
   },
   created: async function () {

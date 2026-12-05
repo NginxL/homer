@@ -26,6 +26,7 @@ logo: "assets/logo.png"
 # icon: "fas fa-skull-crossbones"
 
 header: true # Set to false to hide the header
+navbar: true # Set to false to hide the navbar
 # Optional: Different hotkey for search, defaults to "/"
 # hotkey:
 #   search: "Shift"
