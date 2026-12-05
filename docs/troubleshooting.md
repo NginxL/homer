@@ -110,6 +110,8 @@ Below 1024px, the theme, layout and search tools stay on the bar, and the menu h
 - `.navbar-menu` no longer draws a box (it uses `display: contents`), so background, shadow and padding rules on it have no effect. The links sit in `.navbar-start`, shown only while the menu is open.
 - The tools no longer carry the `is-inline-block-mobile` helper.
 
+On desktop, `.navbar-start` now clips links that don't fit, so effects reaching outside a link, such as a shadow, are cut off at its edges.
+
 If your stylesheet only hid the navbar, set `navbar: false` instead.
 
 ## I cannot select card text, and some tooltips stopped appearing
