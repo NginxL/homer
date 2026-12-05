@@ -195,6 +195,13 @@
           order: 2;
           flex-basis: 100%;
           padding-block: 0.5rem;
+          box-shadow: 0 0.5em 1em
+            hsla(
+              var(--bulma-scheme-h),
+              var(--bulma-scheme-s),
+              var(--bulma-scheme-invert-l),
+              0.1
+            );
         }
         .navbar-menu:not(.is-active) .navbar-start {
           display: none;
